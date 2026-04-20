@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List Organise ta journee simplement</title>
+  <meta
+    name="description"
+    content="Application Todo List simple en HTML, CSS et JavaScript pur pour ajouter, terminer, supprimer et sauvegarder ses taches avec localStorage."
+  >
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0d6efd">
+
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Todo List en JavaScript">
+  <meta
+    property="og:description"
+    content="Une application Todo List simple en JavaScript pur pour organiser ses taches et les sauvegarder avec localStorage."
+  >
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Todo List en JavaScript">
+  <meta
+    name="twitter:description"
+    content="Ajoute, termine, supprime et sauvegarde tes taches dans une Todo List simple en HTML, CSS et JavaScript."
+  >
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="todo-app">
+    <header class="todo-header">
+      <div class="header-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn" type="button" aria-label="Activer le mode sombre">
+          Mode sombre
+        </button>
+      </div>
+      <span class="eyebrow">Un petit pas a la fois</span>
+      <h1>Organise ta journee sans pression</h1>
+      <p>Note ce qui compte, coche ce qui est fait, puis avance tranquillement.</p>
+    </header>
+
+    <section class="todo-panel" aria-label="Gestion des taches">
+      <div class="panel-intro">
+        <h2 class="panel-title">Ta liste du moment</h2>
+        <p class="panel-text">Ajoute une tache simple et garde une vue claire sur ce qu'il te reste.</p>
+      </div>
+
+      <div class="todo-form">
+        <label class="sr-only" for="taskInput">Nouvelle tache</label>
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Exemple : appeler maman ou finir le devoir"
+        >
+        <button id="addTaskBtn" type="button">Ajouter</button>
+      </div>
+
+      <p class="form-help">Astuce : appuie sur Entree pour ajouter plus vite.</p>
+      <p id="taskCounter" class="task-counter">0 tache en cours</p>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
